@@ -118,7 +118,7 @@ Citation metadata for the research software is provided in
 available, cite the associated research and include the repository URL:
 
 > Awnon Bhowmik. *Power--Product Maps over Prime Fields and Prime-Power Rings:
-> Reproduction Code and Data*.
+> Reproduction Code and Census Data*.
 > <https://github.com/awnonbhowmik/power-product-maps-desid>.
 
 ## License

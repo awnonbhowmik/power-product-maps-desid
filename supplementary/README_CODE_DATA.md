@@ -1,4 +1,4 @@
-# Reproduction code and data
+# Reproduction Code and Census Data
 
 Repository: <https://github.com/awnonbhowmik/power-product-maps-desid>
 
