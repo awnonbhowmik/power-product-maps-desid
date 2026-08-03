@@ -121,17 +121,6 @@ available, cite the associated research and include the repository URL:
 > Reproduction Code and Data*.
 > <https://github.com/awnonbhowmik/power-product-maps-desid>.
 
-## Author
-
-**Awnon Bhowmik**<br>
-College of Engineering and Computer Science<br>
-Colorado Technical University<br>
-ORCID: [0000-0001-5858-5417](https://orcid.org/0000-0001-5858-5417)<br>
-Email: [awnonbhowmik@outlook.com](mailto:awnonbhowmik@outlook.com)
-
-The affiliation does not state or imply institutional approval, funding,
-sponsorship, or endorsement.
-
 ## License
 
 No software or data license has been selected. Public availability does not by
