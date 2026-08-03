@@ -1,0 +1,97 @@
+q=  3: observed=   1, predicted=   1, exceptions=0
+q=  5: observed=   2, predicted=   2, exceptions=0
+q=  7: observed=   4, predicted=   4, exceptions=0
+q= 11: observed=   8, predicted=   8, exceptions=0
+q= 13: observed=   4, predicted=   4, exceptions=0
+q= 17: observed=   8, predicted=   8, exceptions=0
+q= 19: observed=  12, predicted=  12, exceptions=0
+q= 23: observed=  20, predicted=  20, exceptions=0
+q= 29: observed=  12, predicted=  12, exceptions=0
+q= 31: observed=  16, predicted=  16, exceptions=0
+q= 37: observed=  12, predicted=  12, exceptions=0
+q= 41: observed=  16, predicted=  16, exceptions=0
+q= 43: observed=  24, predicted=  24, exceptions=0
+q= 47: observed=  44, predicted=  44, exceptions=0
+q= 53: observed=  24, predicted=  24, exceptions=0
+q= 59: observed=  56, predicted=  56, exceptions=0
+q= 61: observed=  16, predicted=  16, exceptions=0
+q= 67: observed=  40, predicted=  40, exceptions=0
+q= 71: observed=  48, predicted=  48, exceptions=0
+q= 73: observed=  24, predicted=  24, exceptions=0
+q= 79: observed=  48, predicted=  48, exceptions=0
+q= 83: observed=  80, predicted=  80, exceptions=0
+q= 89: observed=  40, predicted=  40, exceptions=0
+q= 97: observed=  32, predicted=  32, exceptions=0
+q=101: observed=  40, predicted=  40, exceptions=0
+q=103: observed=  64, predicted=  64, exceptions=0
+q=107: observed= 104, predicted= 104, exceptions=0
+q=109: observed=  36, predicted=  36, exceptions=0
+q=113: observed=  48, predicted=  48, exceptions=0
+q=127: observed=  72, predicted=  72, exceptions=0
+q=131: observed=  96, predicted=  96, exceptions=0
+q=137: observed=  64, predicted=  64, exceptions=0
+q=139: observed=  88, predicted=  88, exceptions=0
+q=149: observed=  72, predicted=  72, exceptions=0
+q=151: observed=  80, predicted=  80, exceptions=0
+q=157: observed=  48, predicted=  48, exceptions=0
+q=163: observed= 108, predicted= 108, exceptions=0
+q=167: observed= 164, predicted= 164, exceptions=0
+q=173: observed=  84, predicted=  84, exceptions=0
+q=179: observed= 176, predicted= 176, exceptions=0
+q=181: observed=  48, predicted=  48, exceptions=0
+q=191: observed= 144, predicted= 144, exceptions=0
+q=193: observed=  64, predicted=  64, exceptions=0
+q=197: observed=  84, predicted=  84, exceptions=0
+q=199: observed= 120, predicted= 120, exceptions=0
+q=211: observed=  96, predicted=  96, exceptions=0
+q=223: observed= 144, predicted= 144, exceptions=0
+q=227: observed= 224, predicted= 224, exceptions=0
+q=229: observed=  72, predicted=  72, exceptions=0
+q=233: observed= 112, predicted= 112, exceptions=0
+q=239: observed= 192, predicted= 192, exceptions=0
+q=241: observed=  64, predicted=  64, exceptions=0
+q=251: observed= 200, predicted= 200, exceptions=0
+q=257: observed= 128, predicted= 128, exceptions=0
+q=263: observed= 260, predicted= 260, exceptions=0
+q=269: observed= 132, predicted= 132, exceptions=0
+q=271: observed= 144, predicted= 144, exceptions=0
+q=277: observed=  88, predicted=  88, exceptions=0
+q=281: observed=  96, predicted=  96, exceptions=0
+q=283: observed= 184, predicted= 184, exceptions=0
+q=293: observed= 144, predicted= 144, exceptions=0
+q=307: observed= 192, predicted= 192, exceptions=0
+q=311: observed= 240, predicted= 240, exceptions=0
+q=313: observed=  96, predicted=  96, exceptions=0
+q=317: observed= 156, predicted= 156, exceptions=0
+q=331: observed= 160, predicted= 160, exceptions=0
+q=337: observed=  96, predicted=  96, exceptions=0
+q=347: observed= 344, predicted= 344, exceptions=0
+q=349: observed= 112, predicted= 112, exceptions=0
+q=353: observed= 160, predicted= 160, exceptions=0
+q=359: observed= 356, predicted= 356, exceptions=0
+q=367: observed= 240, predicted= 240, exceptions=0
+q=373: observed= 120, predicted= 120, exceptions=0
+q=379: observed= 216, predicted= 216, exceptions=0
+q=383: observed= 380, predicted= 380, exceptions=0
+q=389: observed= 192, predicted= 192, exceptions=0
+q=397: observed= 120, predicted= 120, exceptions=0
+q=401: observed= 160, predicted= 160, exceptions=0
+q=409: observed= 128, predicted= 128, exceptions=0
+q=419: observed= 360, predicted= 360, exceptions=0
+q=421: observed=  96, predicted=  96, exceptions=0
+q=431: observed= 336, predicted= 336, exceptions=0
+q=433: observed= 144, predicted= 144, exceptions=0
+q=439: observed= 288, predicted= 288, exceptions=0
+q=443: observed= 384, predicted= 384, exceptions=0
+q=449: observed= 192, predicted= 192, exceptions=0
+q=457: observed= 144, predicted= 144, exceptions=0
+q=461: observed= 176, predicted= 176, exceptions=0
+q=463: observed= 240, predicted= 240, exceptions=0
+q=467: observed= 464, predicted= 464, exceptions=0
+q=479: observed= 476, predicted= 476, exceptions=0
+q=487: observed= 324, predicted= 324, exceptions=0
+q=491: observed= 336, predicted= 336, exceptions=0
+q=499: observed= 328, predicted= 328, exceptions=0
+q=503: observed= 500, predicted= 500, exceptions=0
+Completed 95 odd primes through 503; total conjecture exceptions=0.
+Completed 600 randomized prime-power solution-count checks with seed 20260801.

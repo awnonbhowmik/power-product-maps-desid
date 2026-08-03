@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or data, cite this repository and the associated research."
+title: "Power--Product Maps over Prime Fields and Prime-Power Rings: Reproduction Code and Data"
+version: 1.0.0
+date-released: 2026-08-02
+type: software
+url: "https://github.com/awnonbhowmik/power-product-maps-desid"
+authors:
+  - family-names: Bhowmik
+    given-names: Awnon
+    orcid: "https://orcid.org/0000-0001-5858-5417"
+    affiliation: "College of Engineering and Computer Science, Colorado Technical University, Colorado Springs, CO, USA"
+contact:
+  - family-names: Bhowmik
+    given-names: Awnon
+    email: awnonbhowmik@outlook.com
+keywords:
+  - discrete Lambert map
+  - permutation map
+  - prime-power congruence
+  - computational number theory

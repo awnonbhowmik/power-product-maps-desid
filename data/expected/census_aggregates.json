@@ -1,0 +1,23 @@
+{
+  "q101": {
+    "exceptions": 0,
+    "observed_count": 631,
+    "parameter_pairs": 72566,
+    "predicted_count": 631,
+    "prime_count": 25,
+    "prime_diagonal_permutations": 1
+  },
+  "q503": {
+    "exceptions": 0,
+    "observed_count": 12931,
+    "parameter_pairs": 7222070,
+    "predicted_count": 12931,
+    "prime_count": 95,
+    "prime_diagonal_permutations": 1
+  },
+  "prime_power": {
+    "random_mismatches": 0,
+    "random_trials": 600,
+    "seed": 20260801
+  }
+}
