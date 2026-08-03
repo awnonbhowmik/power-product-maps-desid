@@ -97,7 +97,6 @@ checks in approximately 14.8 seconds; runtime is environment dependent.
 
 ```text
 data/expected/              Machine-readable expected aggregates
-data/generated/             Per-prime census summaries
 scripts/                    Census and verification entry points
 src/power_product_maps/     Reusable Python package
 supplementary/              Standalone program, data, log, and hashes
@@ -106,9 +105,10 @@ tests/                      Arithmetic, census, lifting, and RSA tests
 
 ## Reproducibility and integrity
 
-The full census CSV has 95 per-prime rows; it is not a 7,222,070-row pair-level
-dataset. The code exhaustively evaluates all parameter pairs and writes
-aggregates. Supplementary file hashes are recorded in
+The tracked full census CSV under `supplementary/` has 95 per-prime rows; it is
+not a 7,222,070-row pair-level dataset. The code exhaustively evaluates all
+parameter pairs and writes aggregate scratch output under the ignored
+`data/generated/` directory. Supplementary file hashes are recorded in
 [`supplementary/SHA256SUMS.txt`](supplementary/SHA256SUMS.txt).
 
 ## Citation

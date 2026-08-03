@@ -8,4 +8,5 @@ htmlcov/
 build/
 dist/
 *.egg-info/
+/data/generated/
 /census_summary_q503.csv
