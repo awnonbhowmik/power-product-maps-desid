@@ -1,0 +1,2 @@
+# Preserve the official CC BY 4.0 legal code byte-for-byte, including its EOF.
+LICENSES/CC-BY-4.0.txt -whitespace

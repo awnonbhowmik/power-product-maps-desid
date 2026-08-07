@@ -4,11 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "power-product-maps"
-version = "1.0.0"
+version = "1.1.0"
 description = "Reproducible computations for canonical power-product maps"
 requires-python = ">=3.10"
 authors = [{name = "Awnon Bhowmik", email = "awnonbhowmik@outlook.com"}]
+license = {file = "LICENSES/MIT.txt"}
 dependencies = []
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+]
 
 [tool.setuptools]
 package-dir = {"" = "src"}
@@ -20,6 +26,7 @@ where = ["src"]
 addopts = "-ra"
 markers = ["slow: full q <= 503 integration checks"]
 testpaths = ["tests"]
+pythonpath = ["src", "."]
 
 [tool.ruff]
 line-length = 100

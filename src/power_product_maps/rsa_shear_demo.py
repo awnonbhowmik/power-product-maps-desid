@@ -1,7 +1,7 @@
 """Educational RSA triangular-shear demonstrator; not production cryptography.
 
 Security is inherited solely from textbook RSA on the first coordinate.  The
-public power--product term is an efficiently reversible triangular shear once
+public power-product term is an efficiently reversible triangular shear once
 that coordinate is known and does not define a new hardness assumption.
 """
 

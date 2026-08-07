@@ -1,0 +1,55 @@
+{
+  "census_aggregates": {
+    "exceptions": 0,
+    "observed_count": 12931,
+    "parameter_pairs": 7222070,
+    "predicted_count": 12931,
+    "prime_count": 95,
+    "prime_diagonal_permutation_count": 1
+  },
+  "direct_cross_check": {
+    "limit": 101,
+    "mismatches": 0,
+    "parameter_pairs": 72566,
+    "prime_count": 25
+  },
+  "parameter_domains": {
+    "a": "1 <= a <= q - 2",
+    "b": "b in F_q^*"
+  },
+  "prime_limit": 503,
+  "prime_power_verification": {
+    "mismatches": 0,
+    "repeated_selections": 17,
+    "seed": 20260801,
+    "total_trials": 600,
+    "unique_trials": 583
+  },
+  "release_status": "planned",
+  "release_tag": "v1.1.0",
+  "reproduction_command": [
+    "python3",
+    "supplementary/standalone_reproduction.py",
+    "--limit",
+    "503",
+    "--output",
+    "data/generated/reproduced_census_q503.csv",
+    "--cases-output",
+    "data/generated/reproduced_verification_cases.csv",
+    "--log-output",
+    "data/generated/reproduced_verification_run.log",
+    "--count-checks",
+    "600",
+    "--seed",
+    "20260801",
+    "--direct-cross-check-limit",
+    "101"
+  ],
+  "result_sha256": {
+    "census_summary_q503.csv": "8dd5336e02d7743d1be23ee3136383e228f961ab31c075ab7baf2d3e74281ebd",
+    "verification_cases_seed20260801.csv": "02191ef577d2838bc20fc23b8a0c8a3f08e2b6f7a1a34f58aa2210d20990546c",
+    "verification_run.log": "0db08240033394366b06a1b1800a1bde65974bc13a8282cdac012027da6b659f"
+  },
+  "schema_version": 1,
+  "software_version": "1.1.0"
+}

@@ -1,4 +1,4 @@
-"""Canonical representative-dependent power--product maps."""
+"""Canonical representative-dependent power-product maps."""
 
 from __future__ import annotations
 
@@ -33,4 +33,3 @@ def scaled_value(q: int, alpha: int, a: int, b: int, x: int) -> int:
 def image(q: int, a: int, b: int) -> tuple[int, ...]:
     """Return map values in canonical input order."""
     return tuple(canonical_value(q, a, b, x) for x in range(1, q))
-
