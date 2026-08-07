@@ -93,5 +93,6 @@ q=487: observed= 324, predicted= 324, exceptions=0
 q=491: observed= 336, predicted= 336, exceptions=0
 q=499: observed= 328, predicted= 328, exceptions=0
 q=503: observed= 500, predicted= 500, exceptions=0
+Direct cross-check: limit=101, primes=25, parameter_pairs=72566, mismatches=0.
 Completed 95 odd primes through 503; total conjecture exceptions=0.
-Completed 600 randomized prime-power solution-count checks with seed 20260801.
+Completed 600 deterministic prime-power checks with seed 20260801; unique_cases=583, repeated_selections=17, random_mismatches=0.

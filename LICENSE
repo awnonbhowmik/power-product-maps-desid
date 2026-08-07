@@ -1,0 +1,19 @@
+Copyright (c) 2026 Awnon Bhowmik
+
+This repository uses two licenses:
+
+- Software source code and software configuration files are licensed under
+  the MIT License. The complete license text is in `LICENSES/MIT.txt`.
+- Census data and documentation are licensed under the Creative Commons
+  Attribution 4.0 International Public License (CC BY 4.0). The complete
+  license text is in `LICENSES/CC-BY-4.0.txt`.
+
+For clarity, the MIT License applies to Python files under `src/`, `scripts/`,
+`tests/`, and `supplementary/standalone_reproduction.py`, as well as the
+Makefile, workflow files, and Python project configuration. CC BY 4.0 applies
+to Markdown documentation, `CITATION.cff`, JSON and CSV data, checksum
+manifests, and deterministic verification logs. The license text files retain
+their own terms.
+
+Files that explicitly state different licensing terms are governed by those
+terms.

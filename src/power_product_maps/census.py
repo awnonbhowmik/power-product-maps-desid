@@ -18,7 +18,8 @@ class CensusRow:
     predicted_count: int
     observed_count: int
     exceptions: int
-    prime_diagonal_permutations: str
+    prime_diagonal_parameter_values: str
+    prime_diagonal_permutation_count: int
 
 
 def census_prime(q: int) -> CensusRow:
@@ -62,7 +63,8 @@ def census_prime(q: int) -> CensusRow:
         predicted_count=predicted_count,
         observed_count=observed_count,
         exceptions=exceptions,
-        prime_diagonal_permutations=";".join(diagonal),
+        prime_diagonal_parameter_values=";".join(diagonal),
+        prime_diagonal_permutation_count=len(diagonal),
     )
 
 
@@ -82,8 +84,8 @@ def aggregate(rows: Iterable[CensusRow]) -> dict[str, int]:
         "predicted_count": sum(row.predicted_count for row in rows),
         "observed_count": sum(row.observed_count for row in rows),
         "exceptions": sum(row.exceptions for row in rows),
-        "prime_diagonal_permutations": sum(
-            bool(row.prime_diagonal_permutations) for row in rows
+        "prime_diagonal_permutation_count": sum(
+            row.prime_diagonal_permutation_count for row in rows
         ),
     }
 
@@ -93,6 +95,8 @@ def write_summary(rows: Iterable[CensusRow], path: Path) -> None:
     rows = list(rows)
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(asdict(rows[0]).keys()))
+        writer = csv.DictWriter(
+            handle, fieldnames=list(asdict(rows[0]).keys()), lineterminator="\n"
+        )
         writer.writeheader()
         writer.writerows(asdict(row) for row in rows)

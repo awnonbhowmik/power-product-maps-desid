@@ -1,4 +1,4 @@
-"""Verified computations for canonical power--product maps."""
+"""Verified computations for canonical power-product maps."""
 
 from .canonical_maps import canonical_value, scaled_value
 from .census import CensusRow, census_prime
@@ -13,4 +13,4 @@ __all__ = [
     "theorem_solution_count",
 ]
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
